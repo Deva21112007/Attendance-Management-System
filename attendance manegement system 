@@ -1,0 +1,38 @@
+Attendance Management System
+
+Project Title
+ Attendance Management System
+
+Aim
+ The aim of this project is to develop a simple Attendance Management System to maintain and monitor student attendance records efficiently.
+
+Project Description
+ Attendance Management System is a mini project used to record and manage student attendance. It helps teachers track attendance and maintain records accurately.
+
+Features
+- Add Student Details
+- Mark Attendance
+- View Attendance Records
+- Search Student Attendance
+- Generate Attendance Report
+
+Technologies Used
+- HTML
+- CSS
+- JavaScript
+- GitHub
+
+Advantages
+- Easy Attendance Tracking
+- Reduces Manual Work
+- Saves Time
+- Accurate Record Maintenance
+
+Future Enhancement
+- Student Login
+- Faculty Login
+- Database Integration
+- Attendance Percentage Calculation
+
+Conclusion
+ The Attendance Management System helps in managing student attendance efficiently and reduces paperwork.
